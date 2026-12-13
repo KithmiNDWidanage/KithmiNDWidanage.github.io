@@ -25,11 +25,11 @@ author:
   avatar           : "avatar.jpg"
   name             : "Kithmi N. D. Widanage, PhD"
   pronouns         : "she/her"  
-  bio              : "A Robotics PhD graduate from the University of Sussex, UK, currently working on robot-environment interactions."
+  bio              : "A postdoctoral research associate working on field robotics."
   location         : "London, UK"
-  employer         : "University of Sussex, UK"
-  uri              : "https://profiles.sussex.ac.uk/p561049-kithmi-dickwella-widanage"
-  email            : "k.dickwella-widanage@sussex.ac.uk" 
+  employer         : "Loughborough University, UK"
+  uri              : ""
+  email            : "k.dickwella-widanage@lboro.ac.uk" 
 
   # Academic websites
   academia         : # URL
